@@ -1,0 +1,23 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Compiled binaries
+bin/
+
+# Dataset PDFs (keep dataset_manifest.csv for reproducibility)
+dataset/*/*.pdf
+dataset/.download.part
+
+# Temporary & large experiment artifacts
+encrypted/
+recovered/
+ground_truth/
+results/*.lock
+results/*_progress.log
+results/*_errors.log
+
+# OS / Editor
+.DS_Store
+.vscode/
